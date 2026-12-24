@@ -1,0 +1,2 @@
+# Codexlove
+REGRAS DE RELACIONAMENTO.
